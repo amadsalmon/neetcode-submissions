@@ -117,16 +117,14 @@ class RenderReadmeTest(unittest.TestCase):
         self.readme = build_readme.render_readme(self.problems, self.first_days)
 
     def test_credits_the_automation_to_its_author(self):
-        self.assertIn("This README and its charts update themselves", self.readme)
-        self.assertIn("GitHub Sync pushes my submissions here. I set up the rest", self.readme)
+        self.assertIn("A [script](tools/build_readme.py) I set up maintains this repository automatically", self.readme)
+        self.assertIn("NeetCode's GitHub Sync only pushes my submissions here", self.readme)
         self.assertIn("(.github/workflows/readme.yml)", self.readme)
 
     def test_explains_the_pipeline_with_a_diagram(self):
         self.assertIn("## How this repository maintains itself", self.readme)
-        self.assertIn("```mermaid\nflowchart LR", self.readme)
-
-    def test_counts_problems_and_active_days(self):
-        self.assertIn("**5 problems** across **3 active days**", self.readme)
+        self.assertIn("![How this repository maintains itself](assets/pipeline.svg)", self.readme)
+        self.assertNotIn("mermaid", self.readme)
 
     def test_embeds_the_charts(self):
         self.assertIn("![Problems solved per week](assets/solved-per-week.svg)", self.readme)
@@ -165,7 +163,7 @@ class RenderReadmeTest(unittest.TestCase):
         self.assertEqual(self.readme, reordered)
 
 
-class RenderChartsTest(unittest.TestCase):
+class RenderAssetsTest(unittest.TestCase):
     def test_topic_chart_counts_only_categorized_algorithm_problems(self):
         problems = [
             problem("two-integer-sum", "Arrays & Hashing", "Easy", (0,)),
@@ -173,8 +171,8 @@ class RenderChartsTest(unittest.TestCase):
             problem("brand-new-problem", UNCATEGORIZED, None, (0,)),
             problem("adapter", "Design Patterns", None, (0,), section="Design Patterns"),
         ]
-        files = build_readme.render_charts(problems, {}, date(2026, 11, 29))
-        self.assertEqual(set(files), {"solved-per-week.svg", "topic-share.svg"})
+        files = build_readme.render_assets(problems, {}, date(2026, 11, 29))
+        self.assertEqual(set(files), {"solved-per-week.svg", "topic-share.svg", "pipeline.svg"})
         topic_chart = files["topic-share.svg"]
         self.assertIn("2 data structures and algorithms problems (1 not yet categorized)", topic_chart)
         self.assertNotIn("Design Patterns", topic_chart)

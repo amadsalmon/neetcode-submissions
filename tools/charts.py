@@ -13,7 +13,7 @@ from xml.sax.saxutils import escape
 
 WIDTH = 900
 LEFT_MARGIN = 44
-BAR_COLOR = "#3fb950"
+ACCENT_COLOR = "#5aa9f0"
 TEXT_COLOR = "#8b949e"
 FONT_FAMILY = "-apple-system,Segoe UI,Helvetica,Arial,sans-serif"
 Y_AXIS_STEPS = (1, 2, 5, 10, 20, 50, 100)
@@ -54,7 +54,7 @@ def weekly_chart(buckets: Sequence[tuple[date, int]]) -> str:
         if count:
             parts.append(
                 f"<rect x='{x:.1f}' y='{y_of(count):.1f}' width='{bar_width:.1f}' "
-                f"height='{plot_height * count / y_max:.1f}' rx='2' fill='{BAR_COLOR}'>"
+                f"height='{plot_height * count / y_max:.1f}' rx='2' fill='{ACCENT_COLOR}'>"
                 f"<title>Week of {start:%b} {start.day}: {count}</title></rect>"
             )
             parts.append(_text(center, y_of(count) - 5, str(count), size=11, anchor="middle"))
@@ -83,7 +83,7 @@ def topic_chart(counts: Mapping[str, int], uncategorized: int = 0) -> str:
         bar_width = bar_room * count / widest
         parts.append(_text(label_width - 10, y + 15, topic, anchor="end"))
         parts.append(
-            f"<rect x='{label_width}' y='{y + 3}' width='{bar_width:.1f}' height='16' rx='2' fill='{BAR_COLOR}'>"
+            f"<rect x='{label_width}' y='{y + 3}' width='{bar_width:.1f}' height='16' rx='2' fill='{ACCENT_COLOR}'>"
             f"<title>{escape(topic)}: {count}</title></rect>"
         )
         parts.append(_text(label_width + bar_width + 8, y + 15, f"{round(100 * count / total)}%  ({count})"))

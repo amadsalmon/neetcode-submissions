@@ -12,6 +12,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 import charts
+import diagram
 from history import first_submission_dates
 from layout import ALGORITHMS_SECTION, SECTIONS, SUBMISSION_PATTERN
 
@@ -22,6 +23,7 @@ README_PATH = REPO_ROOT / "README.md"
 ASSETS_DIR = REPO_ROOT / "assets"
 WEEKLY_CHART_FILE = "solved-per-week.svg"
 TOPIC_CHART_FILE = "topic-share.svg"
+PIPELINE_FILE = "pipeline.svg"
 WEEKS_SHOWN = 12
 
 DIFFICULTIES = ("Easy", "Medium", "Hard")
@@ -146,11 +148,10 @@ def _render_header() -> str:
         [
             "# NeetCode Submissions",
             "",
-            "> **This README and its charts update themselves.** "
-            "[NeetCode](https://neetcode.io)'s GitHub Sync pushes my submissions here. "
-            "I set up the rest: a [script](tools/build_readme.py) that sorts the problems by topic and "
-            "difficulty and draws the charts from the git history, and a "
-            "[GitHub Action](.github/workflows/readme.yml) that runs it after every sync. "
+            "> **A [script](tools/build_readme.py) I set up maintains this repository automatically.** "
+            "It sorts the problems by topic and difficulty, draws the charts from the git history, "
+            "and rebuilds this README after every sync. "
+            "NeetCode's GitHub Sync only pushes my submissions here. "
             "Please don't edit the README by hand: changes are overwritten.",
             "",
             "Every submission is kept as it was submitted, retries included. Nothing is curated, "
@@ -194,14 +195,15 @@ def _render_activity() -> str:
     )
 
 
-def render_charts(problems: list[Problem], first_submission_days: Mapping[str, date], today: date) -> dict[str, str]:
-    """Return the SVG chart files, keyed by file name."""
+def render_assets(problems: list[Problem], first_submission_days: Mapping[str, date], today: date) -> dict[str, str]:
+    """Return the SVG files shown in the README, keyed by file name."""
     solved_days = [first_submission_days[p.key] for p in problems if p.key in first_submission_days]
     algorithms = [p for p in problems if p.section == ALGORITHMS_SECTION]
     topic_counts = Counter(p.topic for p in algorithms if p.topic != UNCATEGORIZED)
     return {
         WEEKLY_CHART_FILE: charts.weekly_chart(charts.solved_per_week(solved_days, today, WEEKS_SHOWN)),
         TOPIC_CHART_FILE: charts.topic_chart(topic_counts, sum(1 for p in algorithms if p.topic == UNCATEGORIZED)),
+        PIPELINE_FILE: diagram.pipeline_diagram(),
     }
 
 
@@ -227,22 +229,11 @@ def _render_automation() -> str:
         [
             "## How this repository maintains itself",
             "",
-            "I built the pipeline below so that submitting a solution is the only step. "
-            "The Action also runs every Monday, so the rolling charts stay current in quiet weeks.",
+            "Submitting a solution is the only manual step. "
+            "A [GitHub Action](.github/workflows/readme.yml) runs the script after every push, "
+            "and every Monday so the rolling charts stay current.",
             "",
-            "```mermaid",
-            "flowchart LR",
-            "    subgraph NeetCode",
-            "        A[I submit a solution] --> B[GitHub Sync pushes it here]",
-            "    end",
-            "    subgraph Automation I built",
-            "        C[GitHub Action starts] --> D[Generator reads the folders and git history]",
-            "        D --> E[Sorts problems by topic and difficulty]",
-            "        E --> F[Rebuilds the README and charts]",
-            "        F --> G[Commits only README.md and assets]",
-            "    end",
-            "    B --> C",
-            "```",
+            f"![How this repository maintains itself](assets/{PIPELINE_FILE})",
         ]
     )
 
@@ -321,7 +312,7 @@ def main() -> None:
     first_submission_days = first_submission_dates(REPO_ROOT)
     README_PATH.write_text(render_readme(problems, first_submission_days), encoding="utf-8")
     ASSETS_DIR.mkdir(exist_ok=True)
-    for file_name, svg in render_charts(problems, first_submission_days, date.today()).items():
+    for file_name, svg in render_assets(problems, first_submission_days, date.today()).items():
         (ASSETS_DIR / file_name).write_text(svg, encoding="utf-8")
 
 
