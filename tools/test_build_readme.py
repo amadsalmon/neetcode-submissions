@@ -115,6 +115,13 @@ class RenderReadmeTest(unittest.TestCase):
         self.assertIn("NeetCode's GitHub Sync only pushes my submissions here", self.readme)
         self.assertIn("(.github/workflows/readme.yml)", self.readme)
 
+    def test_pipeline_text_links_to_the_automation(self):
+        pipeline = self.readme.split("## How this repository maintains itself")[1].split("\n## ")[0]
+        self.assertIn('Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) syncs', pipeline)
+        self.assertIn("[GitHub Action](.github/workflows/readme.yml)", pipeline)
+        self.assertIn("[script](tools/build_readme.py)", pipeline)
+        self.assertIn("[tools](tools)", pipeline)
+
     def test_explains_the_pipeline_with_a_diagram(self):
         self.assertIn("## How this repository maintains itself", self.readme)
         self.assertIn("![How this repository maintains itself](assets/pipeline.svg)", self.readme)
