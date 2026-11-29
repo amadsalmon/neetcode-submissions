@@ -10,7 +10,7 @@ Every submission is kept as it was submitted, retries included. Nothing is curat
 - Data Structures & Algorithms: 128
 - Design Patterns: 3
 - SQL: 2
-- Difficulty of the algorithm problems: 57 Easy, 64 Medium, 6 Hard, 1 not yet classified
+- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard
 
 ![Problems solved per week](assets/solved-per-week.svg)
 
@@ -131,7 +131,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [minimum-window-with-characters](Data%20Structures%20%26%20Algorithms/minimum-window-with-characters) | Hard | [submission-15](Data%20Structures%20%26%20Algorithms/minimum-window-with-characters/submission-15.py) |
 | [sliding-window-maximum](Data%20Structures%20%26%20Algorithms/sliding-window-maximum) | Hard | [submission-0](Data%20Structures%20%26%20Algorithms/sliding-window-maximum/submission-0.py) |
 
-### Linked List (8)
+### Linked List (9)
 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
@@ -141,6 +141,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [reverse-a-linked-list](Data%20Structures%20%26%20Algorithms/reverse-a-linked-list) | Easy | [submission-3](Data%20Structures%20%26%20Algorithms/reverse-a-linked-list/submission-3.py) |
 | [add-two-numbers](Data%20Structures%20%26%20Algorithms/add-two-numbers) | Medium | [submission-4](Data%20Structures%20%26%20Algorithms/add-two-numbers/submission-4.py) |
 | [lru-cache](Data%20Structures%20%26%20Algorithms/lru-cache) | Medium | [submission-4](Data%20Structures%20%26%20Algorithms/lru-cache/submission-4.py) |
+| [reorder-linked-list](Data%20Structures%20%26%20Algorithms/reorder-linked-list) | Medium | [submission-0](Data%20Structures%20%26%20Algorithms/reorder-linked-list/submission-0.py) |
 | [singlyLinkedList](Data%20Structures%20%26%20Algorithms/singlyLinkedList) | Medium | [submission-1](Data%20Structures%20%26%20Algorithms/singlyLinkedList/submission-1.py) |
 | [merge-k-sorted-linked-lists](Data%20Structures%20%26%20Algorithms/merge-k-sorted-linked-lists) | Hard | [submission-2](Data%20Structures%20%26%20Algorithms/merge-k-sorted-linked-lists/submission-2.py) |
 
@@ -279,12 +280,6 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | --- | --- | --- |
 | [sql-customers-with-positive-revenue](SQL/sql-customers-with-positive-revenue) | - | [submission-5](SQL/sql-customers-with-positive-revenue/submission-5.sql) |
 | [sql-customers-without-orders](SQL/sql-customers-without-orders) | - | [submission-0](SQL/sql-customers-without-orders/submission-0.sql) |
-
-### Uncategorized (1)
-
-| Problem | Difficulty | Latest |
-| --- | --- | --- |
-| [reorder-linked-list](Data%20Structures%20%26%20Algorithms/reorder-linked-list) | - | [submission-0](Data%20Structures%20%26%20Algorithms/reorder-linked-list/submission-0.py) |
 
 ---
 

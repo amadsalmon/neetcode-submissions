@@ -93,6 +93,7 @@
   "power-of-two": {"topic": "Bit Manipulation", "difficulty": "Easy"},
   "products-of-array-discluding-self": {"topic": "Arrays & Hashing", "difficulty": "Medium"},
   "remove-element": {"topic": "Two Pointers", "difficulty": "Easy"},
+  "reorder-linked-list": {"topic": "Linked List", "difficulty": "Medium"},
   "replace-elements-with-greatest-element-on-right-side": {"topic": "Arrays & Hashing", "difficulty": "Easy"},
   "reverse-a-linked-list": {"topic": "Linked List", "difficulty": "Easy"},
   "reverse-bits": {"topic": "Bit Manipulation", "difficulty": "Easy"},

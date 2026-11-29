@@ -1,33 +1,33 @@
 <svg xmlns='http://www.w3.org/2000/svg' width='900' height='374' viewBox='0 0 900 374' role='img' aria-label='Share of problems by topic'>
 <g font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' fill='#8b949e'>
 <text x='44.0' y='22.0' font-size='15' text-anchor='start' font-weight='600'>Share of problems by topic</text>
-<text x='44.0' y='40.0' font-size='12' text-anchor='start'>127 data structures and algorithms problems (1 not yet categorized)</text>
-<rect x='44.0' y='62' width='119.5' height='44' rx='6' fill='#5aa9f0'><title>Arrays &amp; Hashing: 19</title></rect>
-<text x='103.7' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>15%</text>
-<rect x='165.5' y='62' width='74.7' height='44' rx='6' fill='#7388e8'><title>Graphs: 12</title></rect>
-<text x='202.8' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>9%</text>
-<rect x='242.2' y='62' width='68.3' height='44' rx='6' fill='#8873e8'><title>Trees: 11</title></rect>
-<text x='276.4' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>9%</text>
-<rect x='312.5' y='62' width='61.9' height='44' rx='6' fill='#b373e8'><title>Binary Search: 10</title></rect>
-<text x='343.5' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>8%</text>
-<rect x='376.5' y='62' width='61.9' height='44' rx='6' fill='#de73e8'><title>Dynamic Programming: 10</title></rect>
-<text x='407.4' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>8%</text>
-<rect x='440.4' y='62' width='55.5' height='44' rx='6' fill='#e873c7'><title>Heap / Priority Queue: 9</title></rect>
-<text x='468.2' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>7%</text>
-<rect x='498.0' y='62' width='55.5' height='44' rx='6' fill='#e8739c'><title>Two Pointers: 9</title></rect>
-<text x='525.7' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>7%</text>
-<rect x='555.5' y='62' width='49.1' height='44' rx='6' fill='#e87573'><title>Linked List: 8</title></rect>
-<text x='580.1' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>6%</text>
-<rect x='606.6' y='62' width='49.1' height='44' rx='6' fill='#e8a073'><title>Stack: 8</title></rect>
-<text x='631.2' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>6%</text>
-<rect x='657.8' y='62' width='42.8' height='44' rx='6' fill='#e8cb73'><title>Sliding Window: 7</title></rect>
-<rect x='702.6' y='62' width='30.0' height='44' rx='6' fill='#dae873'><title>Backtracking: 5</title></rect>
-<rect x='734.5' y='62' width='30.0' height='44' rx='6' fill='#afe873'><title>Bit Manipulation: 5</title></rect>
-<rect x='766.5' y='62' width='30.0' height='44' rx='6' fill='#84e873'><title>Greedy: 5</title></rect>
-<rect x='798.5' y='62' width='23.6' height='44' rx='6' fill='#73e88c'><title>Intervals: 4</title></rect>
-<rect x='824.0' y='62' width='17.2' height='44' rx='6' fill='#73e8b7'><title>Math &amp; Geometry: 3</title></rect>
-<rect x='843.2' y='62' width='4.4' height='44' rx='6' fill='#73e8e2'><title>Advanced Graphs: 1</title></rect>
-<rect x='849.6' y='62' width='4.4' height='44' rx='6' fill='#73c3e8'><title>Tries: 1</title></rect>
+<text x='44.0' y='40.0' font-size='12' text-anchor='start'>128 data structures and algorithms problems</text>
+<rect x='44.0' y='62' width='118.5' height='44' rx='6' fill='#5aa9f0'><title>Arrays &amp; Hashing: 19</title></rect>
+<text x='103.3' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>15%</text>
+<rect x='164.5' y='62' width='74.1' height='44' rx='6' fill='#7388e8'><title>Graphs: 12</title></rect>
+<text x='201.6' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>9%</text>
+<rect x='240.7' y='62' width='67.8' height='44' rx='6' fill='#8873e8'><title>Trees: 11</title></rect>
+<text x='274.5' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>9%</text>
+<rect x='310.4' y='62' width='61.4' height='44' rx='6' fill='#b373e8'><title>Binary Search: 10</title></rect>
+<text x='341.2' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>8%</text>
+<rect x='373.9' y='62' width='61.4' height='44' rx='6' fill='#de73e8'><title>Dynamic Programming: 10</title></rect>
+<text x='404.6' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>8%</text>
+<rect x='437.3' y='62' width='55.1' height='44' rx='6' fill='#e873c7'><title>Heap / Priority Queue: 9</title></rect>
+<text x='464.9' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>7%</text>
+<rect x='494.4' y='62' width='55.1' height='44' rx='6' fill='#e8739c'><title>Linked List: 9</title></rect>
+<text x='522.0' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>7%</text>
+<rect x='551.5' y='62' width='55.1' height='44' rx='6' fill='#e87573'><title>Two Pointers: 9</title></rect>
+<text x='579.0' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>7%</text>
+<rect x='608.6' y='62' width='48.8' height='44' rx='6' fill='#e8a073'><title>Stack: 8</title></rect>
+<text x='633.0' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>6%</text>
+<rect x='659.3' y='62' width='42.4' height='44' rx='6' fill='#e8cb73'><title>Sliding Window: 7</title></rect>
+<rect x='703.8' y='62' width='29.7' height='44' rx='6' fill='#dae873'><title>Backtracking: 5</title></rect>
+<rect x='735.5' y='62' width='29.7' height='44' rx='6' fill='#afe873'><title>Bit Manipulation: 5</title></rect>
+<rect x='767.2' y='62' width='29.7' height='44' rx='6' fill='#84e873'><title>Greedy: 5</title></rect>
+<rect x='798.9' y='62' width='23.4' height='44' rx='6' fill='#73e88c'><title>Intervals: 4</title></rect>
+<rect x='824.3' y='62' width='17.0' height='44' rx='6' fill='#73e8b7'><title>Math &amp; Geometry: 3</title></rect>
+<rect x='843.3' y='62' width='4.3' height='44' rx='6' fill='#73e8e2'><title>Advanced Graphs: 1</title></rect>
+<rect x='849.7' y='62' width='4.3' height='44' rx='6' fill='#73c3e8'><title>Tries: 1</title></rect>
 <circle cx='50' cy='146' r='6' fill='#5aa9f0'/>
 <text x='64.0' y='150.0' font-size='13' text-anchor='start'>Arrays &amp; Hashing</text>
 <text x='424.0' y='150.0' font-size='13' text-anchor='end'>15%  (19)</text>
@@ -47,17 +47,17 @@
 <text x='64.0' y='270.0' font-size='13' text-anchor='start'>Heap / Priority Queue</text>
 <text x='424.0' y='270.0' font-size='13' text-anchor='end'>7%  (9)</text>
 <circle cx='50' cy='290' r='6' fill='#e8739c'/>
-<text x='64.0' y='294.0' font-size='13' text-anchor='start'>Two Pointers</text>
+<text x='64.0' y='294.0' font-size='13' text-anchor='start'>Linked List</text>
 <text x='424.0' y='294.0' font-size='13' text-anchor='end'>7%  (9)</text>
 <circle cx='50' cy='314' r='6' fill='#e87573'/>
-<text x='64.0' y='318.0' font-size='13' text-anchor='start'>Linked List</text>
-<text x='424.0' y='318.0' font-size='13' text-anchor='end'>6%  (8)</text>
+<text x='64.0' y='318.0' font-size='13' text-anchor='start'>Two Pointers</text>
+<text x='424.0' y='318.0' font-size='13' text-anchor='end'>7%  (9)</text>
 <circle cx='50' cy='338' r='6' fill='#e8a073'/>
 <text x='64.0' y='342.0' font-size='13' text-anchor='start'>Stack</text>
 <text x='424.0' y='342.0' font-size='13' text-anchor='end'>6%  (8)</text>
 <circle cx='460' cy='146' r='6' fill='#e8cb73'/>
 <text x='474.0' y='150.0' font-size='13' text-anchor='start'>Sliding Window</text>
-<text x='834.0' y='150.0' font-size='13' text-anchor='end'>6%  (7)</text>
+<text x='834.0' y='150.0' font-size='13' text-anchor='end'>5%  (7)</text>
 <circle cx='460' cy='170' r='6' fill='#dae873'/>
 <text x='474.0' y='174.0' font-size='13' text-anchor='start'>Backtracking</text>
 <text x='834.0' y='174.0' font-size='13' text-anchor='end'>4%  (5)</text>
