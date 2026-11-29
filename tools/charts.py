@@ -5,6 +5,7 @@ The colours stay readable on both GitHub's light and dark themes.
 
 from __future__ import annotations
 
+import colorsys
 import math
 from collections import Counter
 from collections.abc import Iterable, Mapping, Sequence
@@ -14,7 +15,14 @@ from xml.sax.saxutils import escape
 WIDTH = 900
 LEFT_MARGIN = 44
 ACCENT_COLOR = "#5aa9f0"
+ACCENT_HUE = 207
+PALETTE_HUE_STEP = 22
+PALETTE_SATURATION = 0.72
+PALETTE_LIGHTNESS = 0.68
+SEGMENT_TEXT_COLOR = "#0d1117"
 TEXT_COLOR = "#8b949e"
+STACK_TOP, STACK_HEIGHT, MIN_LABELED_SEGMENT = 62, 44, 46
+LEGEND_TOP, LEGEND_ROW_HEIGHT, LEGEND_COLUMNS, LEGEND_COLUMN_WIDTH = 150, 24, 2, 410
 FONT_FAMILY = "-apple-system,Segoe UI,Helvetica,Arial,sans-serif"
 Y_AXIS_STEPS = (1, 2, 5, 10, 20, 50, 100)
 MAX_Y_AXIS_LABELS = 4
@@ -67,27 +75,53 @@ def weekly_chart(buckets: Sequence[tuple[date, int]]) -> str:
 
 
 def topic_chart(counts: Mapping[str, int], uncategorized: int = 0) -> str:
+    """One stacked bar with a segment per topic, and a legend that lists every topic."""
     rows = sorted(counts.items(), key=lambda item: (-item[1], item[0]))
     total = sum(counts.values())
     subtitle = f"{total} data structures and algorithms problems"
     if uncategorized:
         subtitle += f" ({uncategorized} not yet categorized)"
-    label_width, value_width, row_height, top = 190, 130, 26, 58
-    height = top + row_height * len(rows) + 12
-    bar_room = WIDTH - label_width - value_width
-    widest = rows[0][1] if rows else 1
+    legend_rows = max(1, math.ceil(len(rows) / LEGEND_COLUMNS))
+    height = LEGEND_TOP + legend_rows * LEGEND_ROW_HEIGHT + 8
+    colors = soft_palette(len(rows))
+    share = lambda count: round(100 * count / total)  # noqa: E731
 
     parts = _open("Share of problems by topic", subtitle, height)
-    for index, (topic, count) in enumerate(rows):
-        y = top + index * row_height
-        bar_width = bar_room * count / widest
-        parts.append(_text(label_width - 10, y + 15, topic, anchor="end"))
+    x = float(LEFT_MARGIN)
+    bar_room = WIDTH - 2 * LEFT_MARGIN
+    for (topic, count), color in zip(rows, colors):
+        width = bar_room * count / total
         parts.append(
-            f"<rect x='{label_width}' y='{y + 3}' width='{bar_width:.1f}' height='16' rx='2' fill='{ACCENT_COLOR}'>"
-            f"<title>{escape(topic)}: {count}</title></rect>"
+            f"<rect x='{x:.1f}' y='{STACK_TOP}' width='{max(width - 2, 1):.1f}' height='{STACK_HEIGHT}' rx='6' "
+            f"fill='{color}'><title>{escape(topic)}: {count}</title></rect>"
         )
-        parts.append(_text(label_width + bar_width + 8, y + 15, f"{round(100 * count / total)}%  ({count})"))
+        if width > MIN_LABELED_SEGMENT:
+            parts.append(
+                f"<text x='{x + width / 2 - 1:.1f}' y='{STACK_TOP + 27}' font-size='12' font-weight='700' "
+                f"text-anchor='middle' fill='{SEGMENT_TEXT_COLOR}'>{share(count)}%</text>"
+            )
+        x += width
+
+    for index, ((topic, count), color) in enumerate(zip(rows, colors)):
+        column, row = divmod(index, legend_rows)
+        left = LEFT_MARGIN + column * LEGEND_COLUMN_WIDTH
+        baseline = LEGEND_TOP + row * LEGEND_ROW_HEIGHT
+        parts.append(f"<circle cx='{left + 6}' cy='{baseline - 4}' r='6' fill='{color}'/>")
+        parts.append(_text(left + 20, baseline, topic, size=13))
+        parts.append(_text(left + LEGEND_COLUMN_WIDTH - 30, baseline, f"{share(count)}%  ({count})", size=13, anchor="end"))
     return _close(parts)
+
+
+def soft_palette(size: int) -> list[str]:
+    """Soft, evenly spaced colors that start at the accent, so neighbouring segments differ."""
+    colors = []
+    for index in range(size):
+        hue = ((ACCENT_HUE + index * PALETTE_HUE_STEP) % 360) / 360
+        red, green, blue = colorsys.hls_to_rgb(hue, PALETTE_LIGHTNESS, PALETTE_SATURATION)
+        colors.append(f"#{round(red * 255):02x}{round(green * 255):02x}{round(blue * 255):02x}")
+    if colors:
+        colors[0] = ACCENT_COLOR
+    return colors
 
 
 def _y_axis_step(top_value: int) -> int:

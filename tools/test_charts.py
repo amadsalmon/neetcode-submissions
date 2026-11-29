@@ -66,13 +66,30 @@ class WeeklyChartTest(unittest.TestCase):
 
 
 class TopicChartTest(unittest.TestCase):
-    def test_orders_topics_by_share_and_shows_percentages(self):
+    def test_lists_every_topic_by_share_with_percentages(self):
         svg = charts.topic_chart({"Graphs": 1, "Arrays & Hashing": 3, "Stack": 1})
         labels = texts(parse(svg))
         self.assertLess(labels.index("Arrays & Hashing"), labels.index("Graphs"))
         self.assertLess(labels.index("Graphs"), labels.index("Stack"))
         self.assertIn("60%  (3)", labels)
         self.assertIn("20%  (1)", labels)
+
+    def test_draws_one_segment_per_topic_and_labels_only_wide_ones(self):
+        root = parse(charts.topic_chart({"Arrays & Hashing": 18, "Graphs": 1, "Stack": 1}))
+        segments = [rect for rect in root.iter(f"{SVG}rect") if rect.get("height") == str(charts.STACK_HEIGHT)]
+        self.assertEqual(len(segments), 3)
+        self.assertIn("90%", texts(root))
+        self.assertNotIn("5%", texts(root))
+
+    def test_gives_every_topic_a_different_color_starting_with_the_accent(self):
+        colors = charts.soft_palette(17)
+        self.assertEqual(colors[0], charts.ACCENT_COLOR)
+        self.assertEqual(len(set(colors)), 17)
+
+    def test_without_topics_it_still_draws_a_valid_chart(self):
+        root = parse(charts.topic_chart({}))
+        self.assertEqual(root.tag, f"{SVG}svg")
+        self.assertEqual(list(root.iter(f"{SVG}rect")), [])
 
     def test_special_characters_in_topic_names_keep_the_svg_well_formed(self):
         svg = charts.topic_chart({"Arrays & Hashing": 2, "Heap / Priority Queue": 1, "A <b> 'c'": 1})
