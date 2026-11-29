@@ -108,13 +108,7 @@ class RenderReadmeTest(unittest.TestCase):
             problem("adapter", "Design Patterns", None, (0,), section="Design Patterns"),
             problem("brand-new-problem", UNCATEGORIZED, None, (0,)),
         ]
-        self.first_days = {
-            "Data Structures & Algorithms/valid-sudoku": date(2026, 11, 2),
-            "Data Structures & Algorithms/two-integer-sum": date(2026, 11, 2),
-            "Data Structures & Algorithms/trapping-rain-water": date(2026, 11, 9),
-            "Design Patterns/adapter": date(2026, 11, 16),
-        }
-        self.readme = build_readme.render_readme(self.problems, self.first_days)
+        self.readme = build_readme.render_readme(self.problems)
 
     def test_credits_the_automation_to_its_author(self):
         self.assertIn("A [script](tools/build_readme.py) I set up maintains this repository automatically", self.readme)
@@ -126,9 +120,13 @@ class RenderReadmeTest(unittest.TestCase):
         self.assertIn("![How this repository maintains itself](assets/pipeline.svg)", self.readme)
         self.assertNotIn("mermaid", self.readme)
 
-    def test_embeds_the_charts(self):
-        self.assertIn("![Problems solved per week](assets/solved-per-week.svg)", self.readme)
-        self.assertIn("![Share of problems by topic](assets/topic-share.svg)", self.readme)
+    def test_at_a_glance_holds_the_stats_and_both_charts(self):
+        at_a_glance = self.readme.split("## At a glance")[1].split("\n## ")[0]
+        self.assertIn("- **5 problems**\n", at_a_glance)
+        self.assertNotIn("active days", self.readme)
+        self.assertIn("![Problems solved per week](assets/solved-per-week.svg)", at_a_glance)
+        self.assertIn("![Share of problems by topic](assets/topic-share.svg)", at_a_glance)
+        self.assertNotIn("## Activity", self.readme)
 
     def test_tables_do_not_count_saved_submissions(self):
         self.assertIn("| Problem | Difficulty | Latest |", self.readme)
@@ -159,7 +157,7 @@ class RenderReadmeTest(unittest.TestCase):
         self.assertIn("**Longest runs**\n\n- [valid-sudoku](", self.readme)
 
     def test_output_is_deterministic(self):
-        reordered = build_readme.render_readme(list(reversed(self.problems)), self.first_days)
+        reordered = build_readme.render_readme(list(reversed(self.problems)))
         self.assertEqual(self.readme, reordered)
 
 

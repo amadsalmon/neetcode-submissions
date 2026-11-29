@@ -129,11 +129,10 @@ def _classify(section: str, slug: str, metadata: dict[str, dict[str, str]]) -> t
     return entry["topic"], entry["difficulty"]
 
 
-def render_readme(problems: list[Problem], first_submission_days: Mapping[str, date]) -> str:
+def render_readme(problems: list[Problem]) -> str:
     parts = [
         _render_header(),
-        _render_at_a_glance(problems, first_submission_days),
-        _render_activity(),
+        _render_at_a_glance(problems),
         _render_layout(),
         _render_automation(),
         _render_highlights(problems),
@@ -160,18 +159,19 @@ def _render_header() -> str:
     )
 
 
-def _render_at_a_glance(problems: list[Problem], first_submission_days: Mapping[str, date]) -> str:
-    active_days = {first_submission_days[p.key] for p in problems if p.key in first_submission_days}
-    lines = [
-        "## At a glance",
-        "",
-        f"- **{len(problems)} problems** across **{len(active_days)} active days**",
-    ]
+def _render_at_a_glance(problems: list[Problem]) -> str:
+    lines = ["## At a glance", "", f"- **{len(problems)} problems**"]
     for section in SECTIONS:
         count = sum(1 for problem in problems if problem.section == section)
         if count:
             lines.append(f"- {section}: {count}")
     lines.append(f"- Difficulty of the algorithm problems: {_difficulty_summary(problems)}")
+    lines += [
+        "",
+        f"![Problems solved per week](assets/{WEEKLY_CHART_FILE})",
+        "",
+        f"![Share of problems by topic](assets/{TOPIC_CHART_FILE})",
+    ]
     return "\n".join(lines)
 
 
@@ -181,18 +181,6 @@ def _difficulty_summary(problems: list[Problem]) -> str:
     summary = ", ".join(f"{count} {name}" for name, count in counts)
     unclassified = sum(1 for problem in algorithms if problem.difficulty is None)
     return f"{summary}, {unclassified} not yet classified" if unclassified else summary
-
-
-def _render_activity() -> str:
-    return "\n".join(
-        [
-            "## Activity",
-            "",
-            f"![Problems solved per week](assets/{WEEKLY_CHART_FILE})",
-            "",
-            f"![Share of problems by topic](assets/{TOPIC_CHART_FILE})",
-        ]
-    )
 
 
 def render_assets(problems: list[Problem], first_submission_days: Mapping[str, date], today: date) -> dict[str, str]:
@@ -310,7 +298,7 @@ def main() -> None:
         if problem.topic == UNCATEGORIZED:
             print(f"No entry in tools/problems.json for '{problem.slug}'", file=sys.stderr)
     first_submission_days = first_submission_dates(REPO_ROOT)
-    README_PATH.write_text(render_readme(problems, first_submission_days), encoding="utf-8")
+    README_PATH.write_text(render_readme(problems), encoding="utf-8")
     ASSETS_DIR.mkdir(exist_ok=True)
     for file_name, svg in render_assets(problems, first_submission_days, date.today()).items():
         (ASSETS_DIR / file_name).write_text(svg, encoding="utf-8")
