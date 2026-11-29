@@ -6,13 +6,11 @@ Every submission is kept as it was submitted, retries included. Nothing is curat
 
 ## At a glance
 
-- **132 problems** across **45 active days**
+- **132 problems**
 - Data Structures & Algorithms: 127
 - Design Patterns: 3
 - SQL: 2
 - Difficulty of the algorithm problems: 57 Easy, 64 Medium, 6 Hard
-
-## Activity
 
 ![Problems solved per week](assets/solved-per-week.svg)
 
