@@ -182,7 +182,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [sum-of-all-subset-xor-totals](Data%20Structures%20%26%20Algorithms/sum-of-all-subset-xor-totals) | Easy | [submission-4](Data%20Structures%20%26%20Algorithms/sum-of-all-subset-xor-totals/submission-4.py) |
 | [combination-target-sum](Data%20Structures%20%26%20Algorithms/combination-target-sum) | Medium | [submission-8](Data%20Structures%20%26%20Algorithms/combination-target-sum/submission-8.py) |
 | [combinations-of-a-phone-number](Data%20Structures%20%26%20Algorithms/combinations-of-a-phone-number) | Medium | [submission-0](Data%20Structures%20%26%20Algorithms/combinations-of-a-phone-number/submission-0.py) |
-| [search-for-word](Data%20Structures%20%26%20Algorithms/search-for-word) | Medium | [submission-0](Data%20Structures%20%26%20Algorithms/search-for-word/submission-0.py) |
+| [search-for-word](Data%20Structures%20%26%20Algorithms/search-for-word) | Medium | [submission-6](Data%20Structures%20%26%20Algorithms/search-for-word/submission-6.py) |
 | [subsets](Data%20Structures%20%26%20Algorithms/subsets) | Medium | [submission-2](Data%20Structures%20%26%20Algorithms/subsets/submission-2.py) |
 
 ### Tries (1)
