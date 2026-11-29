@@ -1,6 +1,6 @@
 # NeetCode Submissions
 
-> **This README and its charts update themselves.** [NeetCode](https://neetcode.io)'s GitHub Sync pushes my submissions here. I set up the rest: a [script](tools/build_readme.py) that sorts the problems by topic and difficulty and draws the charts from the git history, and a [GitHub Action](.github/workflows/readme.yml) that runs it after every sync. Please don't edit the README by hand: changes are overwritten.
+> **A [script](tools/build_readme.py) I set up maintains this repository automatically.** It sorts the problems by topic and difficulty, draws the charts from the git history, and rebuilds this README after every sync. NeetCode's GitHub Sync only pushes my submissions here. Please don't edit the README by hand: changes are overwritten.
 
 Every submission is kept as it was submitted, retries included. Nothing is curated, so what you see is the actual working process.
 
@@ -30,21 +30,9 @@ The number in a file name is NeetCode's own submission counter for that problem.
 
 ## How this repository maintains itself
 
-I built the pipeline below so that submitting a solution is the only step. The Action also runs every Monday, so the rolling charts stay current in quiet weeks.
+Submitting a solution is the only manual step. A [GitHub Action](.github/workflows/readme.yml) runs the script after every push, and every Monday so the rolling charts stay current.
 
-```mermaid
-flowchart LR
-    subgraph NeetCode
-        A[I submit a solution] --> B[GitHub Sync pushes it here]
-    end
-    subgraph Automation I built
-        C[GitHub Action starts] --> D[Generator reads the folders and git history]
-        D --> E[Sorts problems by topic and difficulty]
-        E --> F[Rebuilds the README and charts]
-        F --> G[Commits only README.md and assets]
-    end
-    B --> C
-```
+![How this repository maintains itself](assets/pipeline.svg)
 
 ## Highlights
 

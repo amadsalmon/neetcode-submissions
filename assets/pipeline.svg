@@ -1,0 +1,48 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='250' viewBox='0 0 900 250' role='img' aria-label='How this repository maintains itself'>
+<g font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' fill='#8b949e'>
+<text x='20' y='34' font-size='11' font-weight='700' letter-spacing='1.2' fill='#8b949e'>NEETCODE</text>
+<rect x='20' y='44' width='326' height='3' rx='1.5' fill='#8b949e'/>
+<text x='372' y='34' font-size='11' font-weight='700' letter-spacing='1.2' fill='#5aa9f0'>AUTOMATION I SET UP</text>
+<rect x='372' y='44' width='502' height='3' rx='1.5' fill='#5aa9f0'/>
+<rect x='20' y='72' width='150' height='130' rx='14' fill='#8b949e' fill-opacity='0.10' stroke='#8b949e' stroke-opacity='0.45'/>
+<circle cx='44' cy='98' r='11' fill='#8b949e'/>
+<text x='44' y='102' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>1</text>
+<text x='62' y='103' font-size='14' font-weight='600' fill='#8b949e'>Submit</text>
+<text x='34' y='130' font-size='12'>I solve a problem</text>
+<text x='34' y='147' font-size='12'>on NeetCode</text>
+<path d='M174 137.0 h14 m-5 -5 l5 5 l-5 5' fill='none' stroke='#8b949e' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='196' y='72' width='150' height='130' rx='14' fill='#8b949e' fill-opacity='0.10' stroke='#8b949e' stroke-opacity='0.45'/>
+<circle cx='220' cy='98' r='11' fill='#8b949e'/>
+<text x='220' y='102' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>2</text>
+<text x='238' y='103' font-size='14' font-weight='600' fill='#8b949e'>Sync</text>
+<text x='210' y='130' font-size='12'>NeetCode's GitHub</text>
+<text x='210' y='147' font-size='12'>Sync pushes the</text>
+<text x='210' y='164' font-size='12'>solution here</text>
+<path d='M350 137.0 h14 m-5 -5 l5 5 l-5 5' fill='none' stroke='#8b949e' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='372' y='72' width='150' height='130' rx='14' fill='#5aa9f0' fill-opacity='0.10' stroke='#5aa9f0' stroke-opacity='0.45'/>
+<circle cx='396' cy='98' r='11' fill='#5aa9f0'/>
+<text x='396' y='102' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>3</text>
+<text x='414' y='103' font-size='14' font-weight='600' fill='#5aa9f0'>Trigger</text>
+<text x='386' y='130' font-size='12'>A GitHub Action</text>
+<text x='386' y='147' font-size='12'>starts after every</text>
+<text x='386' y='164' font-size='12'>push and every</text>
+<text x='386' y='181' font-size='12'>Monday</text>
+<path d='M526 137.0 h14 m-5 -5 l5 5 l-5 5' fill='none' stroke='#8b949e' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='548' y='72' width='150' height='130' rx='14' fill='#5aa9f0' fill-opacity='0.10' stroke='#5aa9f0' stroke-opacity='0.45'/>
+<circle cx='572' cy='98' r='11' fill='#5aa9f0'/>
+<text x='572' y='102' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>4</text>
+<text x='590' y='103' font-size='14' font-weight='600' fill='#5aa9f0'>Build</text>
+<text x='562' y='130' font-size='12'>A script reads the</text>
+<text x='562' y='147' font-size='12'>folders and git</text>
+<text x='562' y='164' font-size='12'>history, then sorts</text>
+<text x='562' y='181' font-size='12'>problems by topic</text>
+<path d='M702 137.0 h14 m-5 -5 l5 5 l-5 5' fill='none' stroke='#8b949e' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='724' y='72' width='150' height='130' rx='14' fill='#5aa9f0' fill-opacity='0.10' stroke='#5aa9f0' stroke-opacity='0.45'/>
+<circle cx='748' cy='98' r='11' fill='#5aa9f0'/>
+<text x='748' y='102' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>5</text>
+<text x='766' y='103' font-size='14' font-weight='600' fill='#5aa9f0'>Publish</text>
+<text x='738' y='130' font-size='12'>The README and</text>
+<text x='738' y='147' font-size='12'>charts are rebuilt</text>
+<text x='738' y='164' font-size='12'>and committed</text>
+</g>
+</svg>
