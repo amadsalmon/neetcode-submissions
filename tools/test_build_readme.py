@@ -117,8 +117,8 @@ class RenderReadmeTest(unittest.TestCase):
         self.readme = build_readme.render_readme(self.problems, self.first_days)
 
     def test_credits_the_automation_to_its_author(self):
-        self.assertIn("maintains itself, and I designed and built how", self.readme)
-        self.assertIn("NeetCode](https://neetcode.io)'s GitHub Sync only pushes my raw submissions", self.readme)
+        self.assertIn("This README and its charts update themselves", self.readme)
+        self.assertIn("GitHub Sync pushes my submissions here. I set up the rest", self.readme)
         self.assertIn("(.github/workflows/readme.yml)", self.readme)
 
     def test_explains_the_pipeline_with_a_diagram(self):

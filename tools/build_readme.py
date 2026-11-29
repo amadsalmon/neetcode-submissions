@@ -146,12 +146,11 @@ def _render_header() -> str:
         [
             "# NeetCode Submissions",
             "",
-            "> **This repository maintains itself, and I designed and built how.** "
-            "[NeetCode](https://neetcode.io)'s GitHub Sync only pushes my raw submissions here. "
-            "Everything else on this page is my own work: sorting the problems by topic and difficulty, "
-            "the [generator](tools/build_readme.py) that builds this README and its charts from the "
-            "repository and its git history, its tests, and the "
-            "[GitHub Action](.github/workflows/readme.yml) that reruns it on every sync. "
+            "> **This README and its charts update themselves.** "
+            "[NeetCode](https://neetcode.io)'s GitHub Sync pushes my submissions here. "
+            "I set up the rest: a [script](tools/build_readme.py) that sorts the problems by topic and "
+            "difficulty and draws the charts from the git history, and a "
+            "[GitHub Action](.github/workflows/readme.yml) that runs it after every sync. "
             "Please don't edit the README by hand: changes are overwritten.",
             "",
             "Every submission is kept as it was submitted, retries included. Nothing is curated, "
