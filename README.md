@@ -28,7 +28,7 @@ The number in a file name is NeetCode's own submission counter for that problem.
 
 ## How this repository maintains itself
 
-Submitting a solution is the only manual step. A [GitHub Action](.github/workflows/readme.yml) runs the script after every push, and every Monday so the rolling charts stay current.
+Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) syncs the solution as a commit on this repository. Then a [GitHub Action](.github/workflows/readme.yml) runs the [script](tools/build_readme.py) after every push, and every Monday so the rolling charts stay current. The code, the topic and difficulty list, and the tests are in the [tools](tools) folder.
 
 ![How this repository maintains itself](assets/pipeline.svg)
 
