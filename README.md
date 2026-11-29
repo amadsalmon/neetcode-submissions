@@ -6,11 +6,11 @@ Every submission is kept as it was submitted, retries included. Nothing is curat
 
 ## At a glance
 
-- **132 problems**
-- Data Structures & Algorithms: 127
+- **133 problems**
+- Data Structures & Algorithms: 128
 - Design Patterns: 3
 - SQL: 2
-- Difficulty of the algorithm problems: 57 Easy, 64 Medium, 6 Hard
+- Difficulty of the algorithm problems: 57 Easy, 64 Medium, 6 Hard, 1 not yet classified
 
 ![Problems solved per week](assets/solved-per-week.svg)
 
@@ -279,6 +279,12 @@ Submitting a solution is the only manual step. A [GitHub Action](.github/workflo
 | --- | --- | --- |
 | [sql-customers-with-positive-revenue](SQL/sql-customers-with-positive-revenue) | - | [submission-5](SQL/sql-customers-with-positive-revenue/submission-5.sql) |
 | [sql-customers-without-orders](SQL/sql-customers-without-orders) | - | [submission-0](SQL/sql-customers-without-orders/submission-0.sql) |
+
+### Uncategorized (1)
+
+| Problem | Difficulty | Latest |
+| --- | --- | --- |
+| [reorder-linked-list](Data%20Structures%20%26%20Algorithms/reorder-linked-list) | - | [submission-0](Data%20Structures%20%26%20Algorithms/reorder-linked-list/submission-0.py) |
 
 ---
 
