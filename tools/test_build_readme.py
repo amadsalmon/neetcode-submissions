@@ -1,9 +1,11 @@
 import tempfile
 import unittest
+from datetime import date
 from pathlib import Path
 
 import build_readme
-from build_readme import ALGORITHMS_SECTION, UNCATEGORIZED, Problem
+from build_readme import UNCATEGORIZED, Problem
+from layout import ALGORITHMS_SECTION
 
 METADATA = {
     "two-integer-sum": {"topic": "Arrays & Hashing", "difficulty": "Easy"},
@@ -49,7 +51,7 @@ class DiscoverProblemsTest(unittest.TestCase):
             ]
         )
         self.assertEqual([problem.slug for problem in problems], ["two-integer-sum"])
-        self.assertEqual(problems[0].saved, 1)
+        self.assertEqual(len(problems[0].submissions), 1)
 
     def test_classifies_algorithms_from_metadata_and_other_sections_by_folder(self):
         problems = self.discover(
@@ -106,15 +108,33 @@ class RenderReadmeTest(unittest.TestCase):
             problem("adapter", "Design Patterns", None, (0,), section="Design Patterns"),
             problem("brand-new-problem", UNCATEGORIZED, None, (0,)),
         ]
-        self.readme = build_readme.render_readme(self.problems)
+        self.first_days = {
+            "Data Structures & Algorithms/valid-sudoku": date(2026, 11, 2),
+            "Data Structures & Algorithms/two-integer-sum": date(2026, 11, 2),
+            "Data Structures & Algorithms/trapping-rain-water": date(2026, 11, 9),
+            "Design Patterns/adapter": date(2026, 11, 16),
+        }
+        self.readme = build_readme.render_readme(self.problems, self.first_days)
 
-    def test_states_that_it_is_maintained_automatically(self):
-        self.assertIn("maintained automatically", self.readme)
-        self.assertIn(".github/workflows/readme.yml", self.readme)
+    def test_credits_the_automation_to_its_author(self):
+        self.assertIn("maintains itself, and I designed and built how", self.readme)
+        self.assertIn("NeetCode](https://neetcode.io)'s GitHub Sync only pushes my raw submissions", self.readme)
+        self.assertIn("(.github/workflows/readme.yml)", self.readme)
 
-    def test_counts_problems_and_submissions(self):
-        self.assertIn("**5 problems** and **8 saved submissions**", self.readme)
-        self.assertIn("**2 problems** have more than one saved submission", self.readme)
+    def test_explains_the_pipeline_with_a_diagram(self):
+        self.assertIn("## How this repository maintains itself", self.readme)
+        self.assertIn("```mermaid\nflowchart LR", self.readme)
+
+    def test_counts_problems_and_active_days(self):
+        self.assertIn("**5 problems** across **3 active days**", self.readme)
+
+    def test_embeds_the_charts(self):
+        self.assertIn("![Problems solved per week](assets/solved-per-week.svg)", self.readme)
+        self.assertIn("![Share of problems by topic](assets/topic-share.svg)", self.readme)
+
+    def test_tables_do_not_count_saved_submissions(self):
+        self.assertIn("| Problem | Difficulty | Latest |", self.readme)
+        self.assertNotIn("Saved", self.readme)
 
     def test_sections_follow_topic_order_with_uncategorized_last(self):
         positions = [
@@ -141,7 +161,23 @@ class RenderReadmeTest(unittest.TestCase):
         self.assertIn("**Longest runs**\n\n- [valid-sudoku](", self.readme)
 
     def test_output_is_deterministic(self):
-        self.assertEqual(self.readme, build_readme.render_readme(list(reversed(self.problems))))
+        reordered = build_readme.render_readme(list(reversed(self.problems)), self.first_days)
+        self.assertEqual(self.readme, reordered)
+
+
+class RenderChartsTest(unittest.TestCase):
+    def test_topic_chart_counts_only_categorized_algorithm_problems(self):
+        problems = [
+            problem("two-integer-sum", "Arrays & Hashing", "Easy", (0,)),
+            problem("valid-sudoku", "Arrays & Hashing", "Medium", (0,)),
+            problem("brand-new-problem", UNCATEGORIZED, None, (0,)),
+            problem("adapter", "Design Patterns", None, (0,), section="Design Patterns"),
+        ]
+        files = build_readme.render_charts(problems, {}, date(2026, 11, 29))
+        self.assertEqual(set(files), {"solved-per-week.svg", "topic-share.svg"})
+        topic_chart = files["topic-share.svg"]
+        self.assertIn("2 data structures and algorithms problems (1 not yet categorized)", topic_chart)
+        self.assertNotIn("Design Patterns", topic_chart)
 
 
 if __name__ == "__main__":
