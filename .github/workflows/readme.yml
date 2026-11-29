@@ -1,0 +1,48 @@
+name: Update README
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "Data Structures & Algorithms/**"
+      - "Design Patterns/**"
+      - "SQL/**"
+      - "tools/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-readme
+  cancel-in-progress: false
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Test the generator
+        run: python3 -m unittest discover -s tools -p 'test_*.py'
+
+      - name: Generate README.md
+        run: python3 tools/build_readme.py
+
+      - name: Commit README.md
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README.md is up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Update README"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
