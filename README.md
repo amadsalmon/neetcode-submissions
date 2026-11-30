@@ -285,7 +285,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
-| [hand-of-straights](Data%20Structures%20%26%20Algorithms/hand-of-straights) | - | [submission-0](Data%20Structures%20%26%20Algorithms/hand-of-straights/submission-0.py) |
+| [hand-of-straights](Data%20Structures%20%26%20Algorithms/hand-of-straights) | - | [submission-2](Data%20Structures%20%26%20Algorithms/hand-of-straights/submission-2.py) |
 | [permutations](Data%20Structures%20%26%20Algorithms/permutations) | - | [submission-0](Data%20Structures%20%26%20Algorithms/permutations/submission-0.py) |
 
 ---
