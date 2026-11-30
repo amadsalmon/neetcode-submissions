@@ -6,11 +6,11 @@ Every submission is kept as it was submitted, retries included. Nothing is curat
 
 ## At a glance
 
-- **134 problems**
-- Data Structures & Algorithms: 129
+- **135 problems**
+- Data Structures & Algorithms: 130
 - Design Patterns: 3
 - SQL: 2
-- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 1 not yet classified
+- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 2 not yet classified
 
 ![Problems solved per week](assets/solved-per-week.svg)
 
@@ -281,10 +281,11 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [sql-customers-with-positive-revenue](SQL/sql-customers-with-positive-revenue) | - | [submission-5](SQL/sql-customers-with-positive-revenue/submission-5.sql) |
 | [sql-customers-without-orders](SQL/sql-customers-without-orders) | - | [submission-0](SQL/sql-customers-without-orders/submission-0.sql) |
 
-### Uncategorized (1)
+### Uncategorized (2)
 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
+| [hand-of-straights](Data%20Structures%20%26%20Algorithms/hand-of-straights) | - | [submission-0](Data%20Structures%20%26%20Algorithms/hand-of-straights/submission-0.py) |
 | [permutations](Data%20Structures%20%26%20Algorithms/permutations) | - | [submission-0](Data%20Structures%20%26%20Algorithms/permutations/submission-0.py) |
 
 ---
