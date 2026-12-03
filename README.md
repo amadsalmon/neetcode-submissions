@@ -287,7 +287,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | --- | --- | --- |
 | [combination-target-sum-ii](Data%20Structures%20%26%20Algorithms/combination-target-sum-ii) | - | [submission-0](Data%20Structures%20%26%20Algorithms/combination-target-sum-ii/submission-0.py) |
 | [hand-of-straights](Data%20Structures%20%26%20Algorithms/hand-of-straights) | - | [submission-2](Data%20Structures%20%26%20Algorithms/hand-of-straights/submission-2.py) |
-| [longest-common-subsequence](Data%20Structures%20%26%20Algorithms/longest-common-subsequence) | - | [submission-0](Data%20Structures%20%26%20Algorithms/longest-common-subsequence/submission-0.py) |
+| [longest-common-subsequence](Data%20Structures%20%26%20Algorithms/longest-common-subsequence) | - | [submission-1](Data%20Structures%20%26%20Algorithms/longest-common-subsequence/submission-1.py) |
 | [minimum-size-subarray-sum](Data%20Structures%20%26%20Algorithms/minimum-size-subarray-sum) | - | [submission-3](Data%20Structures%20%26%20Algorithms/minimum-size-subarray-sum/submission-3.py) |
 | [permutations](Data%20Structures%20%26%20Algorithms/permutations) | - | [submission-0](Data%20Structures%20%26%20Algorithms/permutations/submission-0.py) |
 
