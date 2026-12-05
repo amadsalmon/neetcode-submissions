@@ -6,11 +6,11 @@ Every submission is kept as it was submitted, retries included. Nothing is curat
 
 ## At a glance
 
-- **140 problems**
-- Data Structures & Algorithms: 135
+- **141 problems**
+- Data Structures & Algorithms: 136
 - Design Patterns: 3
 - SQL: 2
-- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 7 not yet classified
+- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 8 not yet classified
 
 ![Problems solved per week](assets/solved-per-week.svg)
 
@@ -281,10 +281,11 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [sql-customers-with-positive-revenue](SQL/sql-customers-with-positive-revenue) | - | [submission-5](SQL/sql-customers-with-positive-revenue/submission-5.sql) |
 | [sql-customers-without-orders](SQL/sql-customers-without-orders) | - | [submission-0](SQL/sql-customers-without-orders/submission-0.sql) |
 
-### Uncategorized (7)
+### Uncategorized (8)
 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
+| [binary-tree-inorder-traversal](Data%20Structures%20%26%20Algorithms/binary-tree-inorder-traversal) | - | [submission-0](Data%20Structures%20%26%20Algorithms/binary-tree-inorder-traversal/submission-0.py) |
 | [buy-and-sell-crypto-with-cooldown](Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto-with-cooldown) | - | [submission-2](Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto-with-cooldown/submission-2.py) |
 | [combination-target-sum-ii](Data%20Structures%20%26%20Algorithms/combination-target-sum-ii) | - | [submission-0](Data%20Structures%20%26%20Algorithms/combination-target-sum-ii/submission-0.py) |
 | [find-target-in-rotated-sorted-array](Data%20Structures%20%26%20Algorithms/find-target-in-rotated-sorted-array) | - | [submission-1](Data%20Structures%20%26%20Algorithms/find-target-in-rotated-sorted-array/submission-1.py) |
