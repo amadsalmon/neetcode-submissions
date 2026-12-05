@@ -292,7 +292,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [find-target-in-rotated-sorted-array](Data%20Structures%20%26%20Algorithms/find-target-in-rotated-sorted-array) | - | [submission-1](Data%20Structures%20%26%20Algorithms/find-target-in-rotated-sorted-array/submission-1.py) |
 | [hand-of-straights](Data%20Structures%20%26%20Algorithms/hand-of-straights) | - | [submission-2](Data%20Structures%20%26%20Algorithms/hand-of-straights/submission-2.py) |
 | [longest-common-subsequence](Data%20Structures%20%26%20Algorithms/longest-common-subsequence) | - | [submission-1](Data%20Structures%20%26%20Algorithms/longest-common-subsequence/submission-1.py) |
-| [merge-sorted-array](Data%20Structures%20%26%20Algorithms/merge-sorted-array) | - | [submission-0](Data%20Structures%20%26%20Algorithms/merge-sorted-array/submission-0.py) |
+| [merge-sorted-array](Data%20Structures%20%26%20Algorithms/merge-sorted-array) | - | [submission-1](Data%20Structures%20%26%20Algorithms/merge-sorted-array/submission-1.py) |
 | [minimum-size-subarray-sum](Data%20Structures%20%26%20Algorithms/minimum-size-subarray-sum) | - | [submission-3](Data%20Structures%20%26%20Algorithms/minimum-size-subarray-sum/submission-3.py) |
 | [permutations](Data%20Structures%20%26%20Algorithms/permutations) | - | [submission-0](Data%20Structures%20%26%20Algorithms/permutations/submission-0.py) |
 | [subarray-sum-equals-k](Data%20Structures%20%26%20Algorithms/subarray-sum-equals-k) | - | [submission-1](Data%20Structures%20%26%20Algorithms/subarray-sum-equals-k/submission-1.py) |
