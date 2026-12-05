@@ -285,7 +285,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
-| [binary-tree-inorder-traversal](Data%20Structures%20%26%20Algorithms/binary-tree-inorder-traversal) | - | [submission-0](Data%20Structures%20%26%20Algorithms/binary-tree-inorder-traversal/submission-0.py) |
+| [binary-tree-inorder-traversal](Data%20Structures%20%26%20Algorithms/binary-tree-inorder-traversal) | - | [submission-1](Data%20Structures%20%26%20Algorithms/binary-tree-inorder-traversal/submission-1.py) |
 | [buy-and-sell-crypto-with-cooldown](Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto-with-cooldown) | - | [submission-2](Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto-with-cooldown/submission-2.py) |
 | [combination-target-sum-ii](Data%20Structures%20%26%20Algorithms/combination-target-sum-ii) | - | [submission-0](Data%20Structures%20%26%20Algorithms/combination-target-sum-ii/submission-0.py) |
 | [find-target-in-rotated-sorted-array](Data%20Structures%20%26%20Algorithms/find-target-in-rotated-sorted-array) | - | [submission-1](Data%20Structures%20%26%20Algorithms/find-target-in-rotated-sorted-array/submission-1.py) |
