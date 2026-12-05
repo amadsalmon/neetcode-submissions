@@ -1,7 +1,7 @@
 <svg xmlns='http://www.w3.org/2000/svg' width='900' height='374' viewBox='0 0 900 374' role='img' aria-label='Share of problems by topic'>
 <g font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' fill='#8b949e'>
 <text x='44.0' y='22.0' font-size='15' text-anchor='start' font-weight='600'>Share of problems by topic</text>
-<text x='44.0' y='40.0' font-size='12' text-anchor='start'>128 data structures and algorithms problems (11 not yet categorized)</text>
+<text x='44.0' y='40.0' font-size='12' text-anchor='start'>128 data structures and algorithms problems (12 not yet categorized)</text>
 <rect x='44.0' y='62' width='118.5' height='44' rx='6' fill='#5aa9f0'><title>Arrays &amp; Hashing: 19</title></rect>
 <text x='103.3' y='89' font-size='12' font-weight='700' text-anchor='middle' fill='#0d1117'>15%</text>
 <rect x='164.5' y='62' width='74.1' height='44' rx='6' fill='#7388e8'><title>Graphs: 12</title></rect>
