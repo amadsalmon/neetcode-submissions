@@ -218,7 +218,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
-| [climbing-stairs](Data%20Structures%20%26%20Algorithms/climbing-stairs) | Easy | [submission-4](Data%20Structures%20%26%20Algorithms/climbing-stairs/submission-4.py) |
+| [climbing-stairs](Data%20Structures%20%26%20Algorithms/climbing-stairs) | Easy | [submission-5](Data%20Structures%20%26%20Algorithms/climbing-stairs/submission-5.py) |
 | [min-cost-climbing-stairs](Data%20Structures%20%26%20Algorithms/min-cost-climbing-stairs) | Easy | [submission-7](Data%20Structures%20%26%20Algorithms/min-cost-climbing-stairs/submission-7.py) |
 | [n-th-tribonacci-number](Data%20Structures%20%26%20Algorithms/n-th-tribonacci-number) | Easy | [submission-1](Data%20Structures%20%26%20Algorithms/n-th-tribonacci-number/submission-1.py) |
 | [coin-change](Data%20Structures%20%26%20Algorithms/coin-change) | Medium | [submission-0](Data%20Structures%20%26%20Algorithms/coin-change/submission-0.py) |
