@@ -6,11 +6,11 @@ Every submission is kept as it was submitted, retries included. Nothing is curat
 
 ## At a glance
 
-- **150 problems**
-- Data Structures & Algorithms: 145
+- **151 problems**
+- Data Structures & Algorithms: 146
 - Design Patterns: 3
 - SQL: 2
-- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 17 not yet classified
+- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 18 not yet classified
 
 ![Problems solved per week](assets/solved-per-week.svg)
 
@@ -281,7 +281,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [sql-customers-with-positive-revenue](SQL/sql-customers-with-positive-revenue) | - | [submission-5](SQL/sql-customers-with-positive-revenue/submission-5.sql) |
 | [sql-customers-without-orders](SQL/sql-customers-without-orders) | - | [submission-0](SQL/sql-customers-without-orders/submission-0.sql) |
 
-### Uncategorized (17)
+### Uncategorized (18)
 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
@@ -293,6 +293,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [edit-distance](Data%20Structures%20%26%20Algorithms/edit-distance) | - | [submission-1](Data%20Structures%20%26%20Algorithms/edit-distance/submission-1.py) |
 | [find-target-in-rotated-sorted-array](Data%20Structures%20%26%20Algorithms/find-target-in-rotated-sorted-array) | - | [submission-1](Data%20Structures%20%26%20Algorithms/find-target-in-rotated-sorted-array/submission-1.py) |
 | [generate-parentheses](Data%20Structures%20%26%20Algorithms/generate-parentheses) | - | [submission-1](Data%20Structures%20%26%20Algorithms/generate-parentheses/submission-1.py) |
+| [guess-number-higher-or-lower](Data%20Structures%20%26%20Algorithms/guess-number-higher-or-lower) | - | [submission-0](Data%20Structures%20%26%20Algorithms/guess-number-higher-or-lower/submission-0.py) |
 | [hand-of-straights](Data%20Structures%20%26%20Algorithms/hand-of-straights) | - | [submission-2](Data%20Structures%20%26%20Algorithms/hand-of-straights/submission-2.py) |
 | [longest-common-subsequence](Data%20Structures%20%26%20Algorithms/longest-common-subsequence) | - | [submission-1](Data%20Structures%20%26%20Algorithms/longest-common-subsequence/submission-1.py) |
 | [longest-increasing-subsequence](Data%20Structures%20%26%20Algorithms/longest-increasing-subsequence) | - | [submission-2](Data%20Structures%20%26%20Algorithms/longest-increasing-subsequence/submission-2.py) |
