@@ -6,11 +6,11 @@ Every submission is kept as it was submitted, retries included. Nothing is curat
 
 ## At a glance
 
-- **151 problems**
-- Data Structures & Algorithms: 146
+- **152 problems**
+- Data Structures & Algorithms: 147
 - Design Patterns: 3
 - SQL: 2
-- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 18 not yet classified
+- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 19 not yet classified
 
 ![Problems solved per week](assets/solved-per-week.svg)
 
@@ -281,7 +281,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [sql-customers-with-positive-revenue](SQL/sql-customers-with-positive-revenue) | - | [submission-5](SQL/sql-customers-with-positive-revenue/submission-5.sql) |
 | [sql-customers-without-orders](SQL/sql-customers-without-orders) | - | [submission-0](SQL/sql-customers-without-orders/submission-0.sql) |
 
-### Uncategorized (18)
+### Uncategorized (19)
 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
@@ -303,6 +303,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [permutations](Data%20Structures%20%26%20Algorithms/permutations) | - | [submission-0](Data%20Structures%20%26%20Algorithms/permutations/submission-0.py) |
 | [subarray-sum-equals-k](Data%20Structures%20%26%20Algorithms/subarray-sum-equals-k) | - | [submission-1](Data%20Structures%20%26%20Algorithms/subarray-sum-equals-k/submission-1.py) |
 | [subsets-ii](Data%20Structures%20%26%20Algorithms/subsets-ii) | - | [submission-0](Data%20Structures%20%26%20Algorithms/subsets-ii/submission-0.py) |
+| [word-break](Data%20Structures%20%26%20Algorithms/word-break) | - | [submission-1](Data%20Structures%20%26%20Algorithms/word-break/submission-1.py) |
 
 ---
 
