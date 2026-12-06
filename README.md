@@ -6,11 +6,11 @@ Every submission is kept as it was submitted, retries included. Nothing is curat
 
 ## At a glance
 
-- **146 problems**
-- Data Structures & Algorithms: 141
+- **147 problems**
+- Data Structures & Algorithms: 142
 - Design Patterns: 3
 - SQL: 2
-- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 13 not yet classified
+- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 14 not yet classified
 
 ![Problems solved per week](assets/solved-per-week.svg)
 
@@ -281,7 +281,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [sql-customers-with-positive-revenue](SQL/sql-customers-with-positive-revenue) | - | [submission-5](SQL/sql-customers-with-positive-revenue/submission-5.sql) |
 | [sql-customers-without-orders](SQL/sql-customers-without-orders) | - | [submission-0](SQL/sql-customers-without-orders/submission-0.sql) |
 
-### Uncategorized (13)
+### Uncategorized (14)
 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
@@ -294,6 +294,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [hand-of-straights](Data%20Structures%20%26%20Algorithms/hand-of-straights) | - | [submission-2](Data%20Structures%20%26%20Algorithms/hand-of-straights/submission-2.py) |
 | [longest-common-subsequence](Data%20Structures%20%26%20Algorithms/longest-common-subsequence) | - | [submission-1](Data%20Structures%20%26%20Algorithms/longest-common-subsequence/submission-1.py) |
 | [longest-increasing-subsequence](Data%20Structures%20%26%20Algorithms/longest-increasing-subsequence) | - | [submission-2](Data%20Structures%20%26%20Algorithms/longest-increasing-subsequence/submission-2.py) |
+| [maximum-ascending-subarray-sum](Data%20Structures%20%26%20Algorithms/maximum-ascending-subarray-sum) | - | [submission-1](Data%20Structures%20%26%20Algorithms/maximum-ascending-subarray-sum/submission-1.py) |
 | [merge-sorted-array](Data%20Structures%20%26%20Algorithms/merge-sorted-array) | - | [submission-1](Data%20Structures%20%26%20Algorithms/merge-sorted-array/submission-1.py) |
 | [minimum-size-subarray-sum](Data%20Structures%20%26%20Algorithms/minimum-size-subarray-sum) | - | [submission-3](Data%20Structures%20%26%20Algorithms/minimum-size-subarray-sum/submission-3.py) |
 | [permutations](Data%20Structures%20%26%20Algorithms/permutations) | - | [submission-0](Data%20Structures%20%26%20Algorithms/permutations/submission-0.py) |
