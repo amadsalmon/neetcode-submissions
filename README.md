@@ -291,7 +291,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [combination-target-sum-ii](Data%20Structures%20%26%20Algorithms/combination-target-sum-ii) | - | [submission-0](Data%20Structures%20%26%20Algorithms/combination-target-sum-ii/submission-0.py) |
 | [course-schedule-ii](Data%20Structures%20%26%20Algorithms/course-schedule-ii) | - | [submission-2](Data%20Structures%20%26%20Algorithms/course-schedule-ii/submission-2.py) |
 | [find-target-in-rotated-sorted-array](Data%20Structures%20%26%20Algorithms/find-target-in-rotated-sorted-array) | - | [submission-1](Data%20Structures%20%26%20Algorithms/find-target-in-rotated-sorted-array/submission-1.py) |
-| [generate-parentheses](Data%20Structures%20%26%20Algorithms/generate-parentheses) | - | [submission-0](Data%20Structures%20%26%20Algorithms/generate-parentheses/submission-0.py) |
+| [generate-parentheses](Data%20Structures%20%26%20Algorithms/generate-parentheses) | - | [submission-1](Data%20Structures%20%26%20Algorithms/generate-parentheses/submission-1.py) |
 | [hand-of-straights](Data%20Structures%20%26%20Algorithms/hand-of-straights) | - | [submission-2](Data%20Structures%20%26%20Algorithms/hand-of-straights/submission-2.py) |
 | [longest-common-subsequence](Data%20Structures%20%26%20Algorithms/longest-common-subsequence) | - | [submission-1](Data%20Structures%20%26%20Algorithms/longest-common-subsequence/submission-1.py) |
 | [longest-increasing-subsequence](Data%20Structures%20%26%20Algorithms/longest-increasing-subsequence) | - | [submission-2](Data%20Structures%20%26%20Algorithms/longest-increasing-subsequence/submission-2.py) |
