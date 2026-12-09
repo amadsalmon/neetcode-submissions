@@ -58,7 +58,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
 | [concatenation-of-array](Data%20Structures%20%26%20Algorithms/concatenation-of-array) | Easy | [submission-2](Data%20Structures%20%26%20Algorithms/concatenation-of-array/submission-2.py) |
-| [duplicate-integer](Data%20Structures%20%26%20Algorithms/duplicate-integer) | Easy | [submission-1](Data%20Structures%20%26%20Algorithms/duplicate-integer/submission-1.py) |
+| [duplicate-integer](Data%20Structures%20%26%20Algorithms/duplicate-integer) | Easy | [submission-2](Data%20Structures%20%26%20Algorithms/duplicate-integer/submission-2.py) |
 | [find-words-that-can-be-formed-by-characters](Data%20Structures%20%26%20Algorithms/find-words-that-can-be-formed-by-characters) | Easy | [submission-6](Data%20Structures%20%26%20Algorithms/find-words-that-can-be-formed-by-characters/submission-6.py) |
 | [is-anagram](Data%20Structures%20%26%20Algorithms/is-anagram) | Easy | [submission-3](Data%20Structures%20%26%20Algorithms/is-anagram/submission-3.py) |
 | [largest-3-same-digit-number-in-string](Data%20Structures%20%26%20Algorithms/largest-3-same-digit-number-in-string) | Easy | [submission-3](Data%20Structures%20%26%20Algorithms/largest-3-same-digit-number-in-string/submission-3.py) |
