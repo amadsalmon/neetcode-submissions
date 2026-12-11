@@ -6,11 +6,11 @@ Every submission is kept as it was submitted, retries included. Nothing is curat
 
 ## At a glance
 
-- **155 problems**
-- Data Structures & Algorithms: 150
+- **156 problems**
+- Data Structures & Algorithms: 151
 - Design Patterns: 3
 - SQL: 2
-- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 22 not yet classified
+- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 23 not yet classified
 
 ![Problems solved per week](assets/solved-per-week.svg)
 
@@ -281,7 +281,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [sql-customers-with-positive-revenue](SQL/sql-customers-with-positive-revenue) | - | [submission-5](SQL/sql-customers-with-positive-revenue/submission-5.sql) |
 | [sql-customers-without-orders](SQL/sql-customers-without-orders) | - | [submission-0](SQL/sql-customers-without-orders/submission-0.sql) |
 
-### Uncategorized (22)
+### Uncategorized (23)
 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
@@ -290,6 +290,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [buy-and-sell-crypto-with-cooldown](Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto-with-cooldown) | - | [submission-2](Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto-with-cooldown/submission-2.py) |
 | [combination-target-sum-ii](Data%20Structures%20%26%20Algorithms/combination-target-sum-ii) | - | [submission-0](Data%20Structures%20%26%20Algorithms/combination-target-sum-ii/submission-0.py) |
 | [course-schedule-ii](Data%20Structures%20%26%20Algorithms/course-schedule-ii) | - | [submission-2](Data%20Structures%20%26%20Algorithms/course-schedule-ii/submission-2.py) |
+| [design-word-search-data-structure](Data%20Structures%20%26%20Algorithms/design-word-search-data-structure) | - | [submission-0](Data%20Structures%20%26%20Algorithms/design-word-search-data-structure/submission-0.py) |
 | [edit-distance](Data%20Structures%20%26%20Algorithms/edit-distance) | - | [submission-1](Data%20Structures%20%26%20Algorithms/edit-distance/submission-1.py) |
 | [find-target-in-rotated-sorted-array](Data%20Structures%20%26%20Algorithms/find-target-in-rotated-sorted-array) | - | [submission-1](Data%20Structures%20%26%20Algorithms/find-target-in-rotated-sorted-array/submission-1.py) |
 | [generate-parentheses](Data%20Structures%20%26%20Algorithms/generate-parentheses) | - | [submission-1](Data%20Structures%20%26%20Algorithms/generate-parentheses/submission-1.py) |
