@@ -224,7 +224,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [coin-change](Data%20Structures%20%26%20Algorithms/coin-change) | Medium | [submission-0](Data%20Structures%20%26%20Algorithms/coin-change/submission-0.py) |
 | [count-paths](Data%20Structures%20%26%20Algorithms/count-paths) | Medium | [submission-1](Data%20Structures%20%26%20Algorithms/count-paths/submission-1.py) |
 | [decode-ways](Data%20Structures%20%26%20Algorithms/decode-ways) | Medium | [submission-0](Data%20Structures%20%26%20Algorithms/decode-ways/submission-0.py) |
-| [house-robber](Data%20Structures%20%26%20Algorithms/house-robber) | Medium | [submission-5](Data%20Structures%20%26%20Algorithms/house-robber/submission-5.py) |
+| [house-robber](Data%20Structures%20%26%20Algorithms/house-robber) | Medium | [submission-6](Data%20Structures%20%26%20Algorithms/house-robber/submission-6.py) |
 | [house-robber-ii](Data%20Structures%20%26%20Algorithms/house-robber-ii) | Medium | [submission-7](Data%20Structures%20%26%20Algorithms/house-robber-ii/submission-7.py) |
 | [longest-palindromic-substring](Data%20Structures%20%26%20Algorithms/longest-palindromic-substring) | Medium | [submission-6](Data%20Structures%20%26%20Algorithms/longest-palindromic-substring/submission-6.py) |
 | [palindromic-substrings](Data%20Structures%20%26%20Algorithms/palindromic-substrings) | Medium | [submission-3](Data%20Structures%20%26%20Algorithms/palindromic-substrings/submission-3.py) |
