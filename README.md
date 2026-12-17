@@ -6,11 +6,11 @@ Every submission is kept as it was submitted, retries included. Nothing is curat
 
 ## At a glance
 
-- **160 problems**
-- Data Structures & Algorithms: 155
+- **161 problems**
+- Data Structures & Algorithms: 156
 - Design Patterns: 3
 - SQL: 2
-- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 27 not yet classified
+- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 28 not yet classified
 
 ![Problems solved per week](assets/solved-per-week.svg)
 
@@ -281,10 +281,11 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [sql-customers-with-positive-revenue](SQL/sql-customers-with-positive-revenue) | - | [submission-5](SQL/sql-customers-with-positive-revenue/submission-5.sql) |
 | [sql-customers-without-orders](SQL/sql-customers-without-orders) | - | [submission-0](SQL/sql-customers-without-orders/submission-0.sql) |
 
-### Uncategorized (27)
+### Uncategorized (28)
 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
+| [add-binary](Data%20Structures%20%26%20Algorithms/add-binary) | - | [submission-0](Data%20Structures%20%26%20Algorithms/add-binary/submission-0.py) |
 | [binary-tree-inorder-traversal](Data%20Structures%20%26%20Algorithms/binary-tree-inorder-traversal) | - | [submission-1](Data%20Structures%20%26%20Algorithms/binary-tree-inorder-traversal/submission-1.py) |
 | [binary-tree-postorder-traversal](Data%20Structures%20%26%20Algorithms/binary-tree-postorder-traversal) | - | [submission-1](Data%20Structures%20%26%20Algorithms/binary-tree-postorder-traversal/submission-1.py) |
 | [buy-and-sell-crypto-with-cooldown](Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto-with-cooldown) | - | [submission-2](Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto-with-cooldown/submission-2.py) |
