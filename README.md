@@ -98,7 +98,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [baseball-game](Data%20Structures%20%26%20Algorithms/baseball-game) | Easy | [submission-1](Data%20Structures%20%26%20Algorithms/baseball-game/submission-1.py) |
 | [make-the-string-great](Data%20Structures%20%26%20Algorithms/make-the-string-great) | Easy | [submission-4](Data%20Structures%20%26%20Algorithms/make-the-string-great/submission-4.py) |
 | [number-of-students-unable-to-eat-lunch](Data%20Structures%20%26%20Algorithms/number-of-students-unable-to-eat-lunch) | Easy | [submission-0](Data%20Structures%20%26%20Algorithms/number-of-students-unable-to-eat-lunch/submission-0.py) |
-| [validate-parentheses](Data%20Structures%20%26%20Algorithms/validate-parentheses) | Easy | [submission-3](Data%20Structures%20%26%20Algorithms/validate-parentheses/submission-3.py) |
+| [validate-parentheses](Data%20Structures%20%26%20Algorithms/validate-parentheses) | Easy | [submission-4](Data%20Structures%20%26%20Algorithms/validate-parentheses/submission-4.py) |
 | [car-fleet](Data%20Structures%20%26%20Algorithms/car-fleet) | Medium | [submission-0](Data%20Structures%20%26%20Algorithms/car-fleet/submission-0.py) |
 | [daily-temperatures](Data%20Structures%20%26%20Algorithms/daily-temperatures) | Medium | [submission-5](Data%20Structures%20%26%20Algorithms/daily-temperatures/submission-5.py) |
 | [evaluate-reverse-polish-notation](Data%20Structures%20%26%20Algorithms/evaluate-reverse-polish-notation) | Medium | [submission-8](Data%20Structures%20%26%20Algorithms/evaluate-reverse-polish-notation/submission-8.py) |
