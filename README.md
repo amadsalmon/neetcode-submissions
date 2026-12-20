@@ -6,11 +6,11 @@ Every submission is kept as it was submitted, retries included. Nothing is curat
 
 ## At a glance
 
-- **162 problems**
-- Data Structures & Algorithms: 157
+- **163 problems**
+- Data Structures & Algorithms: 158
 - Design Patterns: 3
 - SQL: 2
-- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 29 not yet classified
+- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 30 not yet classified
 
 ![Problems solved per week](assets/solved-per-week.svg)
 
@@ -281,7 +281,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [sql-customers-with-positive-revenue](SQL/sql-customers-with-positive-revenue) | - | [submission-5](SQL/sql-customers-with-positive-revenue/submission-5.sql) |
 | [sql-customers-without-orders](SQL/sql-customers-without-orders) | - | [submission-0](SQL/sql-customers-without-orders/submission-0.sql) |
 
-### Uncategorized (29)
+### Uncategorized (30)
 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
@@ -291,6 +291,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [buy-and-sell-crypto-with-cooldown](Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto-with-cooldown) | - | [submission-2](Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto-with-cooldown/submission-2.py) |
 | [combination-target-sum-ii](Data%20Structures%20%26%20Algorithms/combination-target-sum-ii) | - | [submission-0](Data%20Structures%20%26%20Algorithms/combination-target-sum-ii/submission-0.py) |
 | [course-schedule-ii](Data%20Structures%20%26%20Algorithms/course-schedule-ii) | - | [submission-2](Data%20Structures%20%26%20Algorithms/course-schedule-ii/submission-2.py) |
+| [delete-node-in-a-bst](Data%20Structures%20%26%20Algorithms/delete-node-in-a-bst) | - | [submission-0](Data%20Structures%20%26%20Algorithms/delete-node-in-a-bst/submission-0.py) |
 | [design-circular-queue](Data%20Structures%20%26%20Algorithms/design-circular-queue) | - | [submission-6](Data%20Structures%20%26%20Algorithms/design-circular-queue/submission-6.py) |
 | [design-word-search-data-structure](Data%20Structures%20%26%20Algorithms/design-word-search-data-structure) | - | [submission-0](Data%20Structures%20%26%20Algorithms/design-word-search-data-structure/submission-0.py) |
 | [edit-distance](Data%20Structures%20%26%20Algorithms/edit-distance) | - | [submission-1](Data%20Structures%20%26%20Algorithms/edit-distance/submission-1.py) |
