@@ -310,7 +310,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [minimum-size-subarray-sum](Data%20Structures%20%26%20Algorithms/minimum-size-subarray-sum) | - | [submission-3](Data%20Structures%20%26%20Algorithms/minimum-size-subarray-sum/submission-3.py) |
 | [multiply-strings](Data%20Structures%20%26%20Algorithms/multiply-strings) | - | [submission-0](Data%20Structures%20%26%20Algorithms/multiply-strings/submission-0.py) |
 | [online-stock-span](Data%20Structures%20%26%20Algorithms/online-stock-span) | - | [submission-0](Data%20Structures%20%26%20Algorithms/online-stock-span/submission-0.py) |
-| [open-the-lock](Data%20Structures%20%26%20Algorithms/open-the-lock) | - | [submission-1](Data%20Structures%20%26%20Algorithms/open-the-lock/submission-1.py) |
+| [open-the-lock](Data%20Structures%20%26%20Algorithms/open-the-lock) | - | [submission-2](Data%20Structures%20%26%20Algorithms/open-the-lock/submission-2.py) |
 | [partition-equal-subset-sum](Data%20Structures%20%26%20Algorithms/partition-equal-subset-sum) | - | [submission-1](Data%20Structures%20%26%20Algorithms/partition-equal-subset-sum/submission-1.py) |
 | [permutations](Data%20Structures%20%26%20Algorithms/permutations) | - | [submission-0](Data%20Structures%20%26%20Algorithms/permutations/submission-0.py) |
 | [subarray-sum-equals-k](Data%20Structures%20%26%20Algorithms/subarray-sum-equals-k) | - | [submission-1](Data%20Structures%20%26%20Algorithms/subarray-sum-equals-k/submission-1.py) |
