@@ -6,11 +6,11 @@ Every submission is kept as it was submitted, retries included. Nothing is curat
 
 ## At a glance
 
-- **163 problems**
-- Data Structures & Algorithms: 158
+- **164 problems**
+- Data Structures & Algorithms: 159
 - Design Patterns: 3
 - SQL: 2
-- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 30 not yet classified
+- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 31 not yet classified
 
 ![Problems solved per week](assets/solved-per-week.svg)
 
@@ -281,7 +281,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [sql-customers-with-positive-revenue](SQL/sql-customers-with-positive-revenue) | - | [submission-5](SQL/sql-customers-with-positive-revenue/submission-5.sql) |
 | [sql-customers-without-orders](SQL/sql-customers-without-orders) | - | [submission-0](SQL/sql-customers-without-orders/submission-0.sql) |
 
-### Uncategorized (30)
+### Uncategorized (31)
 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
@@ -310,6 +310,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [minimum-size-subarray-sum](Data%20Structures%20%26%20Algorithms/minimum-size-subarray-sum) | - | [submission-3](Data%20Structures%20%26%20Algorithms/minimum-size-subarray-sum/submission-3.py) |
 | [multiply-strings](Data%20Structures%20%26%20Algorithms/multiply-strings) | - | [submission-0](Data%20Structures%20%26%20Algorithms/multiply-strings/submission-0.py) |
 | [online-stock-span](Data%20Structures%20%26%20Algorithms/online-stock-span) | - | [submission-0](Data%20Structures%20%26%20Algorithms/online-stock-span/submission-0.py) |
+| [open-the-lock](Data%20Structures%20%26%20Algorithms/open-the-lock) | - | [submission-0](Data%20Structures%20%26%20Algorithms/open-the-lock/submission-0.py) |
 | [partition-equal-subset-sum](Data%20Structures%20%26%20Algorithms/partition-equal-subset-sum) | - | [submission-1](Data%20Structures%20%26%20Algorithms/partition-equal-subset-sum/submission-1.py) |
 | [permutations](Data%20Structures%20%26%20Algorithms/permutations) | - | [submission-0](Data%20Structures%20%26%20Algorithms/permutations/submission-0.py) |
 | [subarray-sum-equals-k](Data%20Structures%20%26%20Algorithms/subarray-sum-equals-k) | - | [submission-1](Data%20Structures%20%26%20Algorithms/subarray-sum-equals-k/submission-1.py) |
