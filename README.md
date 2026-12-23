@@ -6,11 +6,11 @@ Every submission is kept as it was submitted, retries included. Nothing is curat
 
 ## At a glance
 
-- **165 problems**
-- Data Structures & Algorithms: 160
+- **166 problems**
+- Data Structures & Algorithms: 161
 - Design Patterns: 3
 - SQL: 2
-- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 32 not yet classified
+- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 33 not yet classified
 
 ![Problems solved per week](assets/solved-per-week.svg)
 
@@ -281,7 +281,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [sql-customers-with-positive-revenue](SQL/sql-customers-with-positive-revenue) | - | [submission-5](SQL/sql-customers-with-positive-revenue/submission-5.sql) |
 | [sql-customers-without-orders](SQL/sql-customers-without-orders) | - | [submission-0](SQL/sql-customers-without-orders/submission-0.sql) |
 
-### Uncategorized (32)
+### Uncategorized (33)
 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
@@ -308,6 +308,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [maximum-ascending-subarray-sum](Data%20Structures%20%26%20Algorithms/maximum-ascending-subarray-sum) | - | [submission-1](Data%20Structures%20%26%20Algorithms/maximum-ascending-subarray-sum/submission-1.py) |
 | [maximum-product-subarray](Data%20Structures%20%26%20Algorithms/maximum-product-subarray) | - | [submission-2](Data%20Structures%20%26%20Algorithms/maximum-product-subarray/submission-2.py) |
 | [merge-sorted-array](Data%20Structures%20%26%20Algorithms/merge-sorted-array) | - | [submission-1](Data%20Structures%20%26%20Algorithms/merge-sorted-array/submission-1.py) |
+| [minimum-path-sum](Data%20Structures%20%26%20Algorithms/minimum-path-sum) | - | [submission-0](Data%20Structures%20%26%20Algorithms/minimum-path-sum/submission-0.py) |
 | [minimum-size-subarray-sum](Data%20Structures%20%26%20Algorithms/minimum-size-subarray-sum) | - | [submission-3](Data%20Structures%20%26%20Algorithms/minimum-size-subarray-sum/submission-3.py) |
 | [multiply-strings](Data%20Structures%20%26%20Algorithms/multiply-strings) | - | [submission-0](Data%20Structures%20%26%20Algorithms/multiply-strings/submission-0.py) |
 | [online-stock-span](Data%20Structures%20%26%20Algorithms/online-stock-span) | - | [submission-0](Data%20Structures%20%26%20Algorithms/online-stock-span/submission-0.py) |
