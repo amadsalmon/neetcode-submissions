@@ -285,7 +285,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
-| [accounts-merge](Data%20Structures%20%26%20Algorithms/accounts-merge) | - | [submission-1](Data%20Structures%20%26%20Algorithms/accounts-merge/submission-1.py) |
+| [accounts-merge](Data%20Structures%20%26%20Algorithms/accounts-merge) | - | [submission-2](Data%20Structures%20%26%20Algorithms/accounts-merge/submission-2.py) |
 | [add-binary](Data%20Structures%20%26%20Algorithms/add-binary) | - | [submission-0](Data%20Structures%20%26%20Algorithms/add-binary/submission-0.py) |
 | [binary-tree-inorder-traversal](Data%20Structures%20%26%20Algorithms/binary-tree-inorder-traversal) | - | [submission-1](Data%20Structures%20%26%20Algorithms/binary-tree-inorder-traversal/submission-1.py) |
 | [binary-tree-postorder-traversal](Data%20Structures%20%26%20Algorithms/binary-tree-postorder-traversal) | - | [submission-1](Data%20Structures%20%26%20Algorithms/binary-tree-postorder-traversal/submission-1.py) |
