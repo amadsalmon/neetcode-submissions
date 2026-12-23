@@ -6,11 +6,11 @@ Every submission is kept as it was submitted, retries included. Nothing is curat
 
 ## At a glance
 
-- **166 problems**
-- Data Structures & Algorithms: 161
+- **167 problems**
+- Data Structures & Algorithms: 162
 - Design Patterns: 3
 - SQL: 2
-- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 33 not yet classified
+- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 34 not yet classified
 
 ![Problems solved per week](assets/solved-per-week.svg)
 
@@ -281,10 +281,11 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [sql-customers-with-positive-revenue](SQL/sql-customers-with-positive-revenue) | - | [submission-5](SQL/sql-customers-with-positive-revenue/submission-5.sql) |
 | [sql-customers-without-orders](SQL/sql-customers-without-orders) | - | [submission-0](SQL/sql-customers-without-orders/submission-0.sql) |
 
-### Uncategorized (33)
+### Uncategorized (34)
 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
+| [accounts-merge](Data%20Structures%20%26%20Algorithms/accounts-merge) | - | [submission-1](Data%20Structures%20%26%20Algorithms/accounts-merge/submission-1.py) |
 | [add-binary](Data%20Structures%20%26%20Algorithms/add-binary) | - | [submission-0](Data%20Structures%20%26%20Algorithms/add-binary/submission-0.py) |
 | [binary-tree-inorder-traversal](Data%20Structures%20%26%20Algorithms/binary-tree-inorder-traversal) | - | [submission-1](Data%20Structures%20%26%20Algorithms/binary-tree-inorder-traversal/submission-1.py) |
 | [binary-tree-postorder-traversal](Data%20Structures%20%26%20Algorithms/binary-tree-postorder-traversal) | - | [submission-1](Data%20Structures%20%26%20Algorithms/binary-tree-postorder-traversal/submission-1.py) |
