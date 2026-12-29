@@ -205,7 +205,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [max-area-of-island](Data%20Structures%20%26%20Algorithms/max-area-of-island) | Medium | [submission-0](Data%20Structures%20%26%20Algorithms/max-area-of-island/submission-0.py) |
 | [number-of-provinces](Data%20Structures%20%26%20Algorithms/number-of-provinces) | Medium | [submission-0](Data%20Structures%20%26%20Algorithms/number-of-provinces/submission-0.py) |
 | [pacific-atlantic-water-flow](Data%20Structures%20%26%20Algorithms/pacific-atlantic-water-flow) | Medium | [submission-1](Data%20Structures%20%26%20Algorithms/pacific-atlantic-water-flow/submission-1.py) |
-| [rotting-fruit](Data%20Structures%20%26%20Algorithms/rotting-fruit) | Medium | [submission-6](Data%20Structures%20%26%20Algorithms/rotting-fruit/submission-6.py) |
+| [rotting-fruit](Data%20Structures%20%26%20Algorithms/rotting-fruit) | Medium | [submission-8](Data%20Structures%20%26%20Algorithms/rotting-fruit/submission-8.py) |
 | [valid-tree](Data%20Structures%20%26%20Algorithms/valid-tree) | Medium | [submission-4](Data%20Structures%20%26%20Algorithms/valid-tree/submission-4.py) |
 
 ### Advanced Graphs (1)
