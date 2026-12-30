@@ -6,11 +6,11 @@ Every submission is kept as it was submitted, retries included. Nothing is curat
 
 ## At a glance
 
-- **167 problems**
-- Data Structures & Algorithms: 162
+- **168 problems**
+- Data Structures & Algorithms: 163
 - Design Patterns: 3
 - SQL: 2
-- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 34 not yet classified
+- Difficulty of the algorithm problems: 57 Easy, 65 Medium, 6 Hard, 35 not yet classified
 
 ![Problems solved per week](assets/solved-per-week.svg)
 
@@ -222,7 +222,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [min-cost-climbing-stairs](Data%20Structures%20%26%20Algorithms/min-cost-climbing-stairs) | Easy | [submission-7](Data%20Structures%20%26%20Algorithms/min-cost-climbing-stairs/submission-7.py) |
 | [n-th-tribonacci-number](Data%20Structures%20%26%20Algorithms/n-th-tribonacci-number) | Easy | [submission-1](Data%20Structures%20%26%20Algorithms/n-th-tribonacci-number/submission-1.py) |
 | [coin-change](Data%20Structures%20%26%20Algorithms/coin-change) | Medium | [submission-0](Data%20Structures%20%26%20Algorithms/coin-change/submission-0.py) |
-| [count-paths](Data%20Structures%20%26%20Algorithms/count-paths) | Medium | [submission-1](Data%20Structures%20%26%20Algorithms/count-paths/submission-1.py) |
+| [count-paths](Data%20Structures%20%26%20Algorithms/count-paths) | Medium | [submission-3](Data%20Structures%20%26%20Algorithms/count-paths/submission-3.py) |
 | [decode-ways](Data%20Structures%20%26%20Algorithms/decode-ways) | Medium | [submission-0](Data%20Structures%20%26%20Algorithms/decode-ways/submission-0.py) |
 | [house-robber](Data%20Structures%20%26%20Algorithms/house-robber) | Medium | [submission-6](Data%20Structures%20%26%20Algorithms/house-robber/submission-6.py) |
 | [house-robber-ii](Data%20Structures%20%26%20Algorithms/house-robber-ii) | Medium | [submission-7](Data%20Structures%20%26%20Algorithms/house-robber-ii/submission-7.py) |
@@ -281,7 +281,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [sql-customers-with-positive-revenue](SQL/sql-customers-with-positive-revenue) | - | [submission-5](SQL/sql-customers-with-positive-revenue/submission-5.sql) |
 | [sql-customers-without-orders](SQL/sql-customers-without-orders) | - | [submission-0](SQL/sql-customers-without-orders/submission-0.sql) |
 
-### Uncategorized (34)
+### Uncategorized (35)
 
 | Problem | Difficulty | Latest |
 | --- | --- | --- |
@@ -318,6 +318,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [permutations](Data%20Structures%20%26%20Algorithms/permutations) | - | [submission-0](Data%20Structures%20%26%20Algorithms/permutations/submission-0.py) |
 | [subarray-sum-equals-k](Data%20Structures%20%26%20Algorithms/subarray-sum-equals-k) | - | [submission-1](Data%20Structures%20%26%20Algorithms/subarray-sum-equals-k/submission-1.py) |
 | [subsets-ii](Data%20Structures%20%26%20Algorithms/subsets-ii) | - | [submission-0](Data%20Structures%20%26%20Algorithms/subsets-ii/submission-0.py) |
+| [unique-paths-ii](Data%20Structures%20%26%20Algorithms/unique-paths-ii) | - | [submission-0](Data%20Structures%20%26%20Algorithms/unique-paths-ii/submission-0.py) |
 | [word-break](Data%20Structures%20%26%20Algorithms/word-break) | - | [submission-1](Data%20Structures%20%26%20Algorithms/word-break/submission-1.py) |
 
 ---
