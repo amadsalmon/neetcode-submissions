@@ -199,7 +199,7 @@ Each time I solve a problem and click "Submit", [NeetCode](https://neetcode.io) 
 | [island-perimeter](Data%20Structures%20%26%20Algorithms/island-perimeter) | Easy | [submission-6](Data%20Structures%20%26%20Algorithms/island-perimeter/submission-6.py) |
 | [verifying-an-alien-dictionary](Data%20Structures%20%26%20Algorithms/verifying-an-alien-dictionary) | Easy | [submission-0](Data%20Structures%20%26%20Algorithms/verifying-an-alien-dictionary/submission-0.py) |
 | [clone-graph](Data%20Structures%20%26%20Algorithms/clone-graph) | Medium | [submission-4](Data%20Structures%20%26%20Algorithms/clone-graph/submission-4.py) |
-| [count-number-of-islands](Data%20Structures%20%26%20Algorithms/count-number-of-islands) | Medium | [submission-0](Data%20Structures%20%26%20Algorithms/count-number-of-islands/submission-0.py) |
+| [count-number-of-islands](Data%20Structures%20%26%20Algorithms/count-number-of-islands) | Medium | [submission-2](Data%20Structures%20%26%20Algorithms/count-number-of-islands/submission-2.py) |
 | [course-schedule](Data%20Structures%20%26%20Algorithms/course-schedule) | Medium | [submission-1](Data%20Structures%20%26%20Algorithms/course-schedule/submission-1.py) |
 | [islands-and-treasure](Data%20Structures%20%26%20Algorithms/islands-and-treasure) | Medium | [submission-0](Data%20Structures%20%26%20Algorithms/islands-and-treasure/submission-0.py) |
 | [max-area-of-island](Data%20Structures%20%26%20Algorithms/max-area-of-island) | Medium | [submission-0](Data%20Structures%20%26%20Algorithms/max-area-of-island/submission-0.py) |
